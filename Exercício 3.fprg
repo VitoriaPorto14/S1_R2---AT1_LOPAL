@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Exerc&#237;cio 3"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-13 08:35:27 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMjg2NTgwOzIwMjYtMDMtMTM7IjA4OjIxOjQyICI7MjgxNg=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMjg2NTgwOzIwMjYtMDMtMTM7IjA4OjM1OjI3ICI7MjsyOTMz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite a sua idade&quot;" newline="True"/>
+            <input variable="Idade"/>
+            <if expression="Idade &gt;=18">
+                <then>
+                    <output expression="&quot;Maior de idade&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Menor de idade&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
